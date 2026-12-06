@@ -1,0 +1,17 @@
+# Block all patient-level datasets and databases (GDPR safeguard)
+*.csv
+*.tsv
+*.sqlite
+*.sqlite3
+*.db
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.rds
+*.rda
+*.RData
+*.json
+__pycache__/
+*.pyc
+.env
