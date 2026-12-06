@@ -1,7 +1,7 @@
 """
 Command-line entry point reproducing the primary and secondary analyses reported in:
 'Diastolic shock burden and angiotensin II response phenotypes in catecholamine-refractory
-septic and vasodilatory shock: a secondary analysis of a prospective single-center observational cohort'.
+septic and vasodilatory shock: a single-center observational cohort study'.
 
 NOTE: Patient-level CSV files are NOT included in this repository (GDPR / Ethics protocol 23050_OSS).
 """

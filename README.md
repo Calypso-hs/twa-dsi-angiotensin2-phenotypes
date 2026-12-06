@@ -2,7 +2,7 @@
 
 **Statistical Analysis Plan (v9.0) and Reproducible Analytical Code**
 
-- **Study:** Secondary analysis of a prospective single-center observational cohort (Santo Stefano Hospital, Prato — Azienda USL Toscana Centro, Italy; Ethics Committee protocol no. `23050_OSS`, approved 31 January 2023).
+- **Study:** Single-center observational cohort study (Santo Stefano Hospital, Prato — Azienda USL Toscana Centro, Italy; Ethics Committee protocol no. `23050_OSS`, approved 31 January 2023).
 - **Corresponding Author:** Iacopo Cappellini, MD (`iacopo.cappellini@uslcentro.toscana.it`).
 - **Random Seed:** `20261127`
 - **Environment:** Python 3.12+ (`numpy >= 1.26`)
